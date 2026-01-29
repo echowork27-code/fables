@@ -1,0 +1,18 @@
+{
+  "name": "fables",
+  "version": "1.0.0",
+  "description": "Fables — Social Story RPG for Telegram",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "phaser": "^3.90.0",
+    "vite": "^5.4.21"
+  }
+}
